@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carta · Ming Dynasty Alginet</title>
+<meta name="description" content="Carta completa del restaurante chino Ming Dynasty en Alginet: entrantes, arroces, ternera, pollo, mariscos, pato, bebidas, menú del día y menús para compartir.">
+<meta property="og:title" content="Carta · Ming Dynasty Alginet">
+<meta property="og:description" content="Cocina china tradicional, menú del día y celebraciones de hasta 150 personas. Abierto todos los días del año.">
+<meta property="og:type" content="restaurant">
+<meta name="theme-color" content="#f7f0e4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a92e25'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='serif'%3E明%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Ma+Shan+Zheng&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a warm family restaurant, calm, elegant, welcoming
+   IDEA   the restaurant's own carta: ink-wash on rice paper, red seal, brushed 明朝
+   PICTURE the real dining room in an arched frame; real photos alternate left and right down the page
+   COLOUR ivory and rice-paper cream bands, warm ink text, seal red accent, muted gold prices
+   TYPE   Cormorant Garamond for titles, Nunito Sans for text, Ma Shan Zheng for the brush characters
+   LAYOUT hero split with arch photo; then celebraciones, carta, menús, nosotros, reservas, ubicación; one column on phones */
+:root{color-scheme:light;
+--bg:#fffdf9;--cream:#f7f0e4;--paper:#fff;
+--ink:#2a2420;--soft:#6f655e;--line:#ebe1d1;
+--red:#a92e25;--red2:#8e241c;--gold:#9c7a2e;
+--r:16px;--shadow:0 14px 34px rgba(70,45,20,.10)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.2vw,52px)}
+h3{font-size:25px}
+p{margin:0}
+.brush{font-family:"Ma Shan Zheng","KaiTi",serif;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(64px,8vw,112px);padding-inline:max(5vw,18px)}
+.cream{background:var(--cream)}
+.mark{display:block;color:var(--red);font-size:30px;line-height:1;margin-bottom:12px}
+.lead{font-size:17px;color:var(--soft);max-width:58ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:700 15px "Nunito Sans",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:var(--red2)}
+.btn.line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn.line:hover{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid #d9a441;outline-offset:3px}
+
+/* nav */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,253,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,18px);max-width:none}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo b{font:600 23px "Cormorant Garamond",serif;letter-spacing:.06em}
+.logo span{color:var(--red);font-size:21px}
+.top ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.top ul a{text-decoration:none;font-size:15px;color:var(--soft);padding:8px 0;transition:color .2s}
+.top ul a:hover{color:var(--ink)}
+.top .btn{min-height:42px;padding:0 20px}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,88px);align-items:center;padding:clamp(48px,7vw,96px) max(5vw,18px) clamp(120px,11vw,150px)}
+.hero .mark{font-size:34px}
+.hero h1{font-size:clamp(58px,7.6vw,100px);font-weight:500;letter-spacing:-.015em}
+.hero .lead{font-size:clamp(17px,1.5vw,19px);margin:22px 0 32px;max-width:42ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:5/4.3;object-fit:cover;border-radius:999px 999px var(--r) var(--r);box-shadow:var(--shadow)}
+.arch::before{content:"";position:absolute;inset:-14px -14px auto auto;width:100%;height:100%;border:1px solid #d9c6a4;border-radius:999px 999px var(--r) var(--r);z-index:-0;pointer-events:none;transform:translate(0,0)}
+.arch img{position:relative;z-index:1}
+.ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;color:var(--bg)}
+
+/* info strip */
+.strip-out{padding-inline:max(5vw,18px);position:relative;z-index:3;margin-top:-72px}
+.strip{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));box-shadow:var(--shadow)}
+.strip div{padding:22px 28px}
+.strip div+div{border-left:1px solid var(--line)}
+.strip small{display:block;color:var(--red);font-weight:700;font-size:13px;margin-bottom:4px}
+.strip a{text-decoration:none;font-weight:700;white-space:nowrap}
+.strip a:hover{color:var(--red)}
+
+/* split sections */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.split.rev>:first-child{order:2}
+.media{position:relative}
+.media .big{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow)}
+.media .inset{position:absolute;width:44%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);border:8px solid var(--bg);box-shadow:var(--shadow)}
+.cream .media .inset{border-color:var(--cream)}
+.media .inset.br{right:-28px;bottom:-36px}
+.media .inset.bl{left:-28px;bottom:-36px}
+
+/* celebrations */
+.occ{margin-top:30px;border-top:1px solid var(--line)}
+.occ div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.occ svg{width:30px;height:30px;color:var(--red);margin-top:4px}
+.occ h3{font-size:23px}
+.occ p{color:var(--soft);font-size:15px;margin-top:2px}
+.celeb .btn{margin-top:30px}
+
+/* carta */
+.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
+.chead img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 0%;border-radius:var(--r);box-shadow:var(--shadow)}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
+.cat{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:104px;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;transition:border-color .2s,box-shadow .2s,background .2s}
+.cat:hover{border-color:#d8b9a6;box-shadow:0 6px 18px rgba(70,45,20,.07)}
+.cat .brush{font-size:25px;color:var(--red);line-height:1.15}
+.cat b{font:600 19px/1.15 "Cormorant Garamond",serif}
+.cat small{font-size:13px;color:var(--soft)}
+.cat[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 8px 20px rgba(169,46,37,.22)}
+.cat[aria-pressed=true] .brush,.cat[aria-pressed=true] small{color:#fff}
+.panel{margin-top:18px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3.4vw,40px)}
+.panel h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid var(--red)}
+.panel h3 .brush{color:var(--red);font-size:26px}
+.list{columns:2 300px;column-gap:clamp(28px,5vw,64px)}
+.sub{break-after:avoid;break-inside:avoid;margin:20px 0 2px;font:600 20px "Cormorant Garamond",serif;color:var(--red)}
+.dish{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:10px 0;border-bottom:1px dotted #dccfb9;break-inside:avoid}
+.dish.nn{grid-template-columns:minmax(0,1fr) auto}
+.dish i{font-style:normal;color:var(--soft);font-size:13px;font-variant-numeric:tabular-nums}
+.dish em{font-style:normal;font-weight:700;color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.dish em.q{font-weight:400;color:var(--soft);font-size:14px}
+.note{font-size:13px;color:var(--soft);margin-top:16px}
+
+/* set menus */
+.mgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,2fr);gap:18px;margin-top:40px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.daily{border-color:#e2cfae;background:linear-gradient(var(--paper),var(--paper)) padding-box}
+.ctop{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price{font:600 40px/1 "Cormorant Garamond",serif;color:var(--red);white-space:nowrap}
+.course{margin-top:16px;padding-top:14px;border-top:1px dotted #dccfb9}
+.course b{display:block;font-size:13px;color:var(--red);margin-bottom:2px}
+.course p{font-size:15px}
+.shared{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.shared .price{font-size:30px}
+.shared ul{margin:12px 0 0;padding-left:18px;font-size:15px;color:var(--soft)}
+.shared li{margin:3px 0}
+
+/* about */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.facts div{border-top:1px solid var(--red);padding-top:12px}
+.facts b{display:block;font:600 44px/1 "Cormorant Garamond",serif;color:var(--red)}
+.facts span{font-size:14px;color:var(--soft)}
+
+/* reservations */
+.rgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);margin-top:40px;align-items:start}
+.phone{display:flex;align-items:center;gap:16px;padding:18px 22px;border:1px solid var(--line);border-radius:14px;text-decoration:none;margin-bottom:12px;background:var(--paper);transition:border-color .2s}
+.phone:hover{border-color:var(--red)}
+.phone svg{width:26px;height:26px;color:var(--red);flex:none}
+.phone b{font:600 30px/1 "Cormorant Garamond",serif;white-space:nowrap}
+.phone small{display:block;color:var(--soft);font-size:13px;margin-bottom:2px}
+.hours{margin-top:24px}
+.hours div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours b{white-space:nowrap;font-variant-numeric:tabular-nums}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px "Nunito Sans",sans-serif;padding:12px 14px;border-radius:10px;border:1px solid #dccfb9;background:var(--bg);color:var(--ink);min-height:48px}
+input:focus,select:focus,textarea:focus{border-color:var(--red);outline:none;box-shadow:0 0 0 3px rgba(169,46,37,.12)}
+textarea{min-height:120px;resize:vertical}
+.ok{display:none;grid-column:1/-1;background:var(--cream);border-radius:10px;padding:14px;font-size:15px}
+.ok.show{display:block}
+
+/* location */
+.loc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow)}
+.addr{font:600 32px/1.15 "Cormorant Garamond",serif;margin:18px 0 10px}
+.loc .btn{margin-top:26px}
+
+footer{background:#efe5d4;color:var(--soft);font-size:15px;padding:36px max(5vw,18px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:center}
+footer .logo b{color:var(--ink)}
+
+@media(max-width:1000px){.top ul{display:none}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){
+.hero .wrap,.split,.chead,.mgrid,.rgrid{grid-template-columns:minmax(0,1fr)}
+.split.rev>:first-child{order:0}
+.arch::before{display:none}
+.chead img{display:none}
+.media{margin-inline:0 28px}
+.media .big{aspect-ratio:4/3.4}
+}
+@media(max-width:600px){
+.strip{grid-template-columns:minmax(0,1fr)}
+.strip div+div{border-left:0;border-top:1px solid var(--line)}
+.shared,form{grid-template-columns:minmax(0,1fr)}
+.cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cat{min-height:92px}
+.facts b{font-size:34px}
+.logo b{font-size:20px}
+.top .btn{padding:0 16px}
+.media .inset{width:40%}
+.media .inset.br{right:-18px}
+.media .inset.bl{left:auto;right:-18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ptitle{padding:clamp(32px,5vw,56px) max(5vw,18px) clamp(24px,3vw,36px)}
+.ptitle .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.ptitle h1{font-size:clamp(44px,6vw,72px);font-weight:500}
+.pinfo{font-size:15px;color:var(--soft);text-align:right}
+.pinfo a{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+#carta.band{padding-top:clamp(20px,3vw,32px)}
+.back{color:var(--soft);font-size:15px;text-decoration:none}
+.back:hover{color:var(--ink)}
+@media(max-width:600px){
+.pinfo{text-align:left}
+.cats{gap:8px;margin-top:20px}
+.cat{min-height:0;padding:10px 12px;flex-direction:row;align-items:baseline;gap:8px}
+.cat .brush{font-size:19px;white-space:nowrap;flex:none}
+.cat b{font-size:17px}
+.cat small{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="../"><b>MING DYNASTY</b><span class="brush">明朝</span></a>
+    <ul>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#menus">Menús</a></li>
+      <li><a href="../#celebraciones">Celebraciones</a></li>
+      <li><a href="../">Web completa</a></li>
+    </ul>
+    <a class="btn red" href="tel:+34961759545">Llamar</a>
+  </div>
+</header>
+
+<section class="ptitle cream">
+  <div class="wrap">
+    <div>
+      <span class="mark brush">菜单</span>
+      <h1>Nuestra carta</h1>
+    </div>
+    <p class="pinfo">Abierto todos los días · 12:00–16:00 y 19:30–24:00<br>Reservas <a href="tel:+34961759545">961 759 545</a> · <a href="tel:+34608742496">608 742 496</a></p>
+  </div>
+</section>
+
+<section class="band" id="carta">
+  <div class="wrap">
+    <p class="lead" style="margin-top:0">Elige un tipo de plato para verlo.</p>
+    <div class="cats" id="cats"></div>
+    <div class="panel" id="panel" role="region" aria-live="polite"></div>
+    <p class="note">Si tienes alguna alergia o intolerancia, pregúntanos y te indicamos los alérgenos de cada plato. Precios con IVA incluido.</p>
+  </div>
+</section>
+<section class="band cream" id="menus">
+  <div class="wrap">
+    <span class="mark brush">套餐</span>
+    <h2>Nuestros menús</h2>
+    <p class="lead">Un menú cerrado a buen precio, para comer a diario o para compartir en la mesa.</p>
+    <div class="mgrid">
+      <div class="card daily">
+        <div class="ctop"><h3>Menú del día</h3><span class="price">13,30 €</span></div>
+        <div class="course"><b>Primero, a elegir entre</b><p>Ensalada china · Rollo de primavera · Pan chino · Sopa de pollo</p></div>
+        <div class="course"><b>Segundo, a elegir entre</b><p>Arroz frito 3 delicias · Tallarines fritos 3 delicias · Fideos fritos 3 delicias</p></div>
+        <div class="course"><b>Tercero, a elegir entre</b><p>Cerdo agridulce · Pollo al limón · Bolas de pollo frito · Pollo con verduras · Pollo con almendras · Ternera con verduras · Ternera con cebolla · Ternera con salsa curry</p></div>
+        <div class="course"><b>Incluye</b><p>Postre o café, y agua, cerveza o refresco</p></div>
+      </div>
+      <div class="shared" id="sets"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="../"><b>MING DYNASTY</b><span class="brush">明朝</span></a>
+    <span>Av. Poble Nou, 103 · Alginet</span>
+    <a class="back" href="../">Ver la web completa →</a>
+  </div>
+</footer>
+
+<script>
+{
+
+const sets = [
+  ["Menú para 2 personas","29,60",["2 rollos de primavera","Ensalada china","Arroz frito 3 delicias","Ternera con salsa de ostras","Pollo limón","Postre o café"]],
+  ["Menú para 3 personas","39,60",["3 rollos de primavera","Ensalada china","Arroz frito 3 delicias","Ternera con salsa de ostras","Pollo con almendras","Pollo limón","Postre o café"]],
+  ["Menú para 4 personas","54,60",["4 rollos de primavera","Ensalada china","2 arroces fritos 3 delicias","Ternera con salsa de ostras","Pollo limón","Pollo con almendras","Bolas de pollo frito","Postre o café"]],
+  ["Menú para 5 personas","69,90",["5 rollos de primavera","2 ensaladas chinas","2 arroces fritos 3 delicias","Ternera con salsa de ostras","Pollo con almendras","Cerdo agridulce","Bolas de pollo frito","Familia feliz","Postre o café"]]
+];
+const blocks = [
+  ["entrantes","Entrantes","前菜",[["1","Ensalada china","4,50"],["1a","Ensalada de col","4,50"],["2","Ensalada de gambas","5,00"],["3","Ensalada de cangrejo","6,00"],["4","Ensalada de algas","5,90"],["5","Rollo de primavera","2,50"],["6","Rollito de la casa","3,50"],["7","Pan chino","3,00"],["8","Pan de gambas","3,60"],["9","Wan tun frito","4,20"],["9a","Patata frita","4,20"],["10","Capricho con carne","5,90"],["10a","Entremeses variados","8,60"]]],
+  ["sopas","Sopas","汤",[["11","Sopa de aletas de tiburón","4,30"],["12","Sopa de pollo con champiñón","4,10"],["13","Sopa agripicante","4,30"],["14","Sopa de marisco","4,50"],["15","Sopa de maíz con cangrejo","4,50"],["16","Sopa de wan tun","4,30"]]],
+  ["arroces","Arroces, tallarines y verduras","饭面",[["17","Arroz frito 3 delicias","5,20"],["18","Arroz frito con gambas","5,60"],["19","Arroz frito Ming","6,30"],["20","Arroz frito India","6,30"],["21","Arroz frito con ternera","5,70"],["21a","Arroz frito con pollo","5,70"],["22","Tallarines fritos 3 delicias","6,00"],["23","Tallarines fritos con gambas","6,30"],["24","Tallarines fritos con ternera","6,00"],["25","Tallarines a la plancha","6,80"],["26","Fideos de arroz fritos 3 delicias","6,50"],["27","Fideos de arroz fritos con gambas","6,80"],["28","Fideos de arroz fritos con ternera","6,50"],["29","Verduras variadas salteadas","6,20"],["30","Tempura frita","7,20"]]],
+  ["ternera","Ternera","牛肉",[["31","Ternera con bambú y setas chinas","8,60"],["32","Ternera con salsa de ostras","8,40"],["33","Ternera con pimientos verdes","8,20"],["34","Ternera con picante","8,40"],["35","Ternera con cebolla","8,20"],["36","Ternera con salsa curry","8,40"],["37","Ternera con pimienta negra","8,60"],["38","Ternera con salsa mantequilla","9,00"],["39","Ternera a la plancha","9,00"],["40","Ternera con patatas","8,60"],["41","Ternera con champiñones","8,40"],["41a","Ternera con verduras","8,20"]]],
+  ["pollo","Pollo","鸡肉",[["42","Pollo con bambú y setas chinas","7,70"],["43","Pollo con almendras","7,50"],["44","Pollo con salsa picante","7,50"],["45","Pollo con patatas","7,70"],["46","Bolas de pollo frito","7,50"],["47","Pollo con salsa curry","7,50"],["48","Filete de pollo frito con almendras","7,50"],["49","Pollo Chong yu","8,40"],["50","Pollo a la plancha","8,40"],["51","Pollo Kon bao","8,40"],["52","Pollo limón","7,50"],["53","Pollo con champiñones","7,70"],["54","Pollo con verduras","7,40"]]],
+  ["cerdo","Cerdo","猪肉",[["55","Cerdo agridulce","7,50"],["56","Cerdo con puerros a la plancha","8,30"],["57","Costillas agridulces","8,60"],["58","Costillas asadas","8,60"]]],
+  ["mariscos","Gambas, langostinos y calamares","海鲜",[["59","Gambas con bambú y setas chinas","10,20"],["60","Gambas con verduras","9,70"],["61","Gambas con salsa picante","10,00"],["62","Gambas agridulce","9,90"],["63","Gambas a la plancha","10,20"],["64","Gambas con sal y pimienta","10,20"],["65","Gambas Kon bao","10,20"],["66","Langostino frito","10,00"],["67","Langostino a la plancha","11,50"],["68","Langostino con salsa mantequilla","11,50"],["69","Langostino con bambú y setas chinas","11,50"],["70","Calamares con salsa picante","8,60"],["71","Calamares a la plancha","8,90"]]],
+  ["pato","Pato","烤鸭",[["72","Pato Beijing","15,30"],["72a","Pato a la plancha","11,00"],["73","Pato asado","11,30"],["73a","Pato con bambú y setas chinas","11,00"],["74","Pato a la naranja","11,00"],["75","Pato con piña","11,00"]]],
+  ["especialidades","Especialidades de la casa","招牌",[["76","Ku-bak 3 delicias","8,30"],["77","Ku-bak con gambas","8,50"],["78","Hormigas en árbol","9,00"],["79","Pescado con bambú y setas chinas","8,00"],["79a","Pescado frito","8,00"],["80","Cangrejo con salsa china","10,80"],["81","Cangrejo con sal y pimienta","10,80"],["82","Ancas de rana Kon bao","10,80"],["83","Ancas de rana con sal y pimienta","10,80"],["84","Familia feliz","8,60"]]]
+];
+const drinks = [
+  ["Refrescos y cervezas",[["Agua 1/2","2,70"],["Cerveza china","2,60"],["Cerveza Estrella","2,40"],["Cerveza Estrella Galicia","2,40"],["Cerveza Heineken","2,60"],["Fanta naranja o limón","2,60"],["Gaseosa 1/2","2,20"],["Tónica","2,60"],["Coca-Cola, sin cafeína, light o zero","2,60"],["Nestea","2,40"],["Zumo","2,00"],["Aquarius","2,40"]]],
+  ["Vino tinto",[["Vino de la casa","7,60"],["Castillo de Liria","8,60"],["Castillo de Barón Turís Reserva","9,80"],["Enterizo Reserva","11,20"],["Sangre de Toro","11,80"],["Estola Reserva","11,80"],["Romeral","8,90"],["Faustino VII",""],["El Coto Crianza","13,60"],["Cune Crianza","13,90"],["Marqués de Cáceres Crianza",""],["Campo Viejo Tempranillo",""],["Campo Viejo Crianza","12,90"],["Lambrusco","8,60"]]],
+  ["Vino blanco",[["Vino de la casa","7,60"],["Castillo de Liria","8,60"],["Marina Alta","12,60"],["Diamante","11,90"],["Blanc Pescador","11,20"]]],
+  ["Vino rosado y sangría",[["Vino de la casa","7,60"],["Castillo de Liria","8,60"],["Lambrusco","8,60"],["Peñascal","10,20"],["Mateus","10,90"],["Sangría 2/3","7,60"],["Sangría","9,60"]]],
+  ["Cava y aperitivos",[["Benjamín",""],["Freixenet",""],["Campari","4,60"],["Martini blanco o rojo","3,20"],["Mistela","2,80"],["Ricard","4,30"]]],
+  ["Anís y coñac",[["Anís de Cazalla","3,80"],["Anís del Mono","3,90"],["Marie Brizard","3,60"],["Carlos III","4,20"],["Jerez 103","3,90"],["Magno","3,90"],["Soberano","3,30"],["Terry","3,30"],["Terry 1900","3,90"],["Torres 10","4,30"],["Veterano","3,30"]]],
+  ["Licores",[["Baileys","4,60"],["Disaronno","5,60"],["Frangelico","4,30"],["Licor de crema","4,00"],["Licor de manzana","2,80"],["Orujo de hierbas","3,30"],["Pacharán","4,30"],["Ponche","4,60"],["Tequila","3,30"],["Tía María","4,60"]]],
+  ["Ron, ginebra y vodka",[["Bacardi","4,90"],["Cacique","4,30"],["Malibú","4,60"],["Ron Negrita","3,80"],["Beefeater","4,50"],["Larios","3,30"],["Absolut",""],["Smirnoff",""],["Red Vodka",""]]],
+  ["Whisky y combinados",[["Ballantine's","4,20"],["Cardhu","6,90"],["Chivas Regal","6,90"],["Cutty Sark","4,20"],["Jack Daniel's","6,90"],["J&B","4,20"],["White Label o Red Label","4,20"],["Cuba libre","6,50"],["Gin tónica","6,00"]]]
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pr = p => p ? `<em>${esc(p)} €</em>` : `<em class="q">consultar</em>`;
+document.getElementById("sets").innerHTML = sets.map(([t,p,items])=>`<div class="card"><div class="ctop"><h3>${esc(t)}</h3><span class="price">${esc(p)} €</span></div><ul>${items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
+
+const cats = blocks.map(([id,t,h,items])=>({id,t,h,n:items.length,html:items.map(([n,name,p])=>`<div class="dish"><i>${esc(n)}</i><span>${esc(name)}</span>${pr(p)}</div>`).join("")}));
+cats.push({id:"bebidas",t:"Bebidas",h:"饮品",n:drinks.reduce((a,d)=>a+d[1].length,0),html:drinks.map(([t,items])=>`<p class="sub">${esc(t)}</p>${items.map(([name,p])=>`<div class="dish nn"><span>${esc(name)}</span>${pr(p)}</div>`).join("")}`).join("")});
+const catsEl = document.getElementById("cats"), panelEl = document.getElementById("panel");
+catsEl.innerHTML = cats.map((c,i)=>`<button class="cat" id="cat-${c.id}" aria-pressed="${i===0}" aria-controls="panel"><span class="brush">${c.h}</span><b>${esc(c.t)}</b><small>${c.n} ${c.id==="bebidas"?"bebidas":"platos"}</small></button>`).join("");
+const showCat = (i, scroll) => {
+  const c = cats[i];
+  [...catsEl.children].forEach((b,j)=>b.setAttribute("aria-pressed", j===i));
+  panelEl.innerHTML = `<h3>${esc(c.t)} <span class="brush">${c.h}</span></h3><div class="list">${c.html}</div>`;
+  if (scroll && panelEl.getBoundingClientRect().top > innerHeight*0.7) panelEl.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start"});
+};
+catsEl.addEventListener("click", e => { const b = e.target.closest(".cat"); if (b) showCat([...catsEl.children].indexOf(b), true); });
+showCat(0, false);
+
+}
+</script>
+</body>
+</html>
