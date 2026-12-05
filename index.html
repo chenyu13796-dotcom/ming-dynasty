@@ -64,16 +64,15 @@ p{margin:0}
 .top .btn{min-height:42px;padding:0 20px}
 
 /* hero */
-.hero{background:var(--cream);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,88px);align-items:center;padding:clamp(48px,7vw,96px) max(5vw,18px) clamp(120px,11vw,150px)}
+.hero{background:var(--cream) url(img/sala.jpg) center 62%/cover no-repeat;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 75% at 50% 48%,rgba(247,240,228,.9) 0%,rgba(247,240,228,.8) 55%,rgba(247,240,228,.62) 100%)}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:min(80svh,720px);padding:clamp(64px,9vw,120px) max(5vw,18px) clamp(140px,13vw,180px)}
 .hero .mark{font-size:34px}
-.hero h1{font-size:clamp(58px,7.6vw,100px);font-weight:500;letter-spacing:-.015em}
-.hero .lead{font-size:clamp(17px,1.5vw,19px);margin:22px 0 32px;max-width:42ch}
+.hero h1{font-size:clamp(58px,8.6vw,118px);font-weight:500;letter-spacing:-.015em}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);margin:22px auto 34px;max-width:46ch;color:#4d443d}
+.hero .ctas{justify-content:center}
+.hero .rule{width:64px;height:1px;background:var(--red);margin:22px auto 0}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.arch{position:relative}
-.arch img{width:100%;aspect-ratio:5/4.3;object-fit:cover;border-radius:999px 999px var(--r) var(--r);box-shadow:var(--shadow)}
-.arch::before{content:"";position:absolute;inset:-14px -14px auto auto;width:100%;height:100%;border:1px solid #d9c6a4;border-radius:999px 999px var(--r) var(--r);z-index:-0;pointer-events:none;transform:translate(0,0)}
-.arch img{position:relative;z-index:1}
 .ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;color:var(--bg)}
 
 /* info strip */
@@ -104,8 +103,9 @@ p{margin:0}
 .celeb .btn{margin-top:30px}
 
 /* carta */
-.chead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:end}
-.chead img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 0%;border-radius:var(--r);box-shadow:var(--shadow)}
+.chead{text-align:center;padding:clamp(40px,7vw,110px) 0 clamp(8px,2vw,24px)}
+.chead .lead{margin-inline:auto;color:#4d443d}
+#carta{background:linear-gradient(180deg,rgba(247,240,228,.74) 0,rgba(247,240,228,.82) 300px,rgba(247,240,228,.97) 560px,var(--cream) 720px),url(img/tinta.jpg) center 12%/100% auto no-repeat,var(--cream)}
 .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
 .cat{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:104px;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;transition:border-color .2s,box-shadow .2s,background .2s}
 .cat:hover{border-color:#d8b9a6;box-shadow:0 6px 18px rgba(70,45,20,.07)}
@@ -178,8 +178,6 @@ footer .logo b{color:var(--ink)}
 @media(max-width:900px){
 .hero .wrap,.split,.chead,.mgrid,.rgrid{grid-template-columns:minmax(0,1fr)}
 .split.rev>:first-child{order:0}
-.arch::before{display:none}
-.chead img{display:none}
 .media{margin-inline:0 28px}
 .media .big{aspect-ratio:4/3.4}
 }
@@ -220,13 +218,13 @@ footer .logo b{color:var(--ink)}
     <div>
       <span class="mark brush">明朝 · 中餐</span>
       <h1>Ming Dynasty</h1>
+      <div class="rule"></div>
       <p class="lead">Gastronomía costera del sur de China, en Alginet. Más de cien platos, un salón para 150 personas y la mesa siempre puesta, todos los días del año.</p>
       <div class="ctas">
         <a class="btn red" href="#reservas">Reservar mesa</a>
         <a class="btn line" href="#carta">Ver la carta</a>
       </div>
     </div>
-    <div class="arch"><img src="img/sala.jpg" alt="Salón principal de Ming Dynasty con mesas preparadas"></div>
   </div>
   <svg class="ridge" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
     <path fill="currentColor" opacity=".45" d="M0 52 C120 30 200 42 300 28 C380 18 430 38 520 33 C640 25 700 8 820 21 C930 33 1000 14 1110 23 C1220 31 1320 12 1440 26 V70 H0Z"/>
@@ -271,7 +269,6 @@ footer .logo b{color:var(--ink)}
         <h2>La carta</h2>
         <p class="lead">Más de cien platos preparados al momento. Elige un tipo de plato para verlos.</p>
       </div>
-      <img src="img/tinta.jpg" alt="Pintura de tinta china de la portada de nuestra carta">
     </div>
     <div class="cats" id="cats"></div>
     <div class="panel" id="panel" role="region" aria-live="polite"></div>
