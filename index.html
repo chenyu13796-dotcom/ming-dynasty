@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ming Dynasty · Restaurante chino en Alginet</title>
-<meta name="description" content="Restaurante chino Ming Dynasty en Alginet (Av. Poble Nou, 103), gastronomía costera del sur de China. Más de 100 platos, menú del día, menús para compartir y celebraciones de hasta 150 personas. Abierto todos los días. Reservas: 961 759 545 · 608 742 496.">
+<meta name="description" content="Restaurante chino Ming Dynasty en Alginet (Av. Poble Nou, 103), gastronomía costera del sur de China. Más de 100 platos, menú del día, menús para compartir y celebraciones de hasta 150 personas. Abierto todos los días. Servicio a domicilio con envío gratis desde 12 €. Reservas: 961 759 545 · 608 742 496.">
 <meta property="og:title" content="Ming Dynasty · Restaurante chino en Alginet">
 <meta property="og:description" content="Gastronomía costera del sur de China en Alginet, menú del día y celebraciones de hasta 150 personas. Abierto todos los días del año.">
 <meta property="og:type" content="restaurant">
@@ -77,7 +77,7 @@ p{margin:0}
 
 /* info strip */
 .strip-out{padding-inline:max(5vw,18px);position:relative;z-index:3;margin-top:-72px}
-.strip{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));box-shadow:var(--shadow)}
+.strip{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));box-shadow:var(--shadow)}
 .strip div{padding:22px 28px}
 .strip div+div{border-left:1px solid var(--line)}
 .strip small{display:block;color:var(--red);font-weight:700;font-size:13px;margin-bottom:4px}
@@ -183,7 +183,7 @@ footer{background:#efe5d4;color:var(--soft);font-size:15px;padding:36px max(5vw,
 footer .wrap{display:flex;justify-content:space-between;gap:16px 32px;flex-wrap:wrap;align-items:center}
 footer .logo b{color:var(--ink)}
 
-@media(max-width:1000px){.top ul{display:none}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}.top ul{display:none}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){
 .hero .wrap,.split,.chead,.mgrid,.rgrid{grid-template-columns:minmax(0,1fr)}
 .split.rev>:first-child{order:0}
@@ -316,6 +316,7 @@ footer .logo b{color:var(--ink)}
     <div><small>Horario</small><p><b>12:00 – 16:00</b> y <b>19:30 – 24:00</b><br>Abierto todos los días del año</p></div>
     <div><small>Reservas por teléfono</small><p><a href="tel:+34961759545">961 759 545</a><br><a href="tel:+34608742496">608 742 496</a></p></div>
     <div><small>Dirección</small><p>Av. Poble Nou, 103<br>46230 Alginet, Valencia</p></div>
+    <div><small>Servicio a domicilio</small><p><b>Envío gratis</b> en pedidos<br>desde 12 €. Pide por teléfono</p></div>
   </div>
 </div>
 
@@ -386,7 +387,7 @@ footer .logo b{color:var(--ink)}
   <div class="wrap" style="position:relative">
     <span class="mark brush">套餐</span>
     <h2>Nuestros menús</h2>
-    <p class="lead">Un menú cerrado a buen precio, para comer a diario o para compartir en la mesa.</p>
+    <p class="lead">Un menú cerrado a buen precio, para comer a diario o para compartir en la mesa. También a domicilio, con envío gratis en pedidos desde 12 €.</p>
     <div class="mgrid">
       <div class="card daily">
         <div class="ctop"><h3>Menú del día</h3><span class="price">13,30 €</span></div>
