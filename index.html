@@ -103,9 +103,18 @@ p{margin:0}
 .celeb .btn{margin-top:30px}
 
 /* carta */
-.chead{text-align:center;padding:clamp(40px,7vw,110px) 0 clamp(8px,2vw,24px)}
+.chead{position:relative;text-align:center;padding:clamp(8px,2vw,24px) 0 clamp(8px,2vw,16px)}
+.chead .txt{position:relative;z-index:1;max-width:560px;margin:0 auto}
+.vase{position:absolute;bottom:-14px;width:140px;height:252px}
+.vase.l{left:4%}
+.vase.r{right:4%;transform:scaleX(-1)}
+.cl{position:absolute;color:var(--red);opacity:.14;pointer-events:none}
+.fretline{display:block;width:168px;height:12px;margin:22px auto 0}
+.fretband{display:block;width:100%;height:12px;opacity:.55}
+.menus-orn{position:absolute;right:max(3vw,10px);top:40px;width:220px;height:110px}
+#menus{position:relative;overflow:hidden}
+@media(max-width:900px){.vase{display:none}}
 .chead .lead{margin-inline:auto;color:#4d443d}
-#carta{background:linear-gradient(180deg,rgba(247,240,228,.74) 0,rgba(247,240,228,.82) 300px,rgba(247,240,228,.97) 560px,var(--cream) 720px),url(img/tinta.jpg) center 12%/100% auto no-repeat,var(--cream)}
 .cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
 .cat{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-height:104px;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;text-align:left;font-family:inherit;transition:border-color .2s,box-shadow .2s,background .2s}
 .cat:hover{border-color:#d8b9a6;box-shadow:0 6px 18px rgba(70,45,20,.07)}
@@ -198,6 +207,76 @@ footer .logo b{color:var(--ink)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- meiping vase, blue-and-white porcelain -->
+    <clipPath id="vclip"><path d="M86 8h28v13q0 7 9 11C162 42 188 72 188 120C188 196 152 274 142 342H58C48 274 12 196 12 120C12 72 38 42 77 32q9-4 9-11z"/></clipPath>
+    <linearGradient id="vshade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".0"/>
+      <stop offset=".28" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1b2f5e" stop-opacity=".22"/>
+    </linearGradient>
+    <symbol id="vase" viewBox="0 0 200 360">
+      <ellipse cx="100" cy="346" rx="70" ry="9" fill="#2a2420" opacity=".10"/>
+      <g clip-path="url(#vclip)">
+        <rect width="200" height="360" fill="#fbfaf6"/>
+        <!-- lip -->
+        <rect y="6" width="200" height="16" fill="#23407e"/>
+        <!-- shoulder: ruyi cloud collar -->
+        <path d="M0 34H200V58C186 58 182 74 170 84C160 92 150 86 146 96C140 110 124 112 116 102C110 94 90 94 84 102C76 112 60 110 54 96C50 86 40 92 30 84C18 74 14 58 0 58Z" fill="#23407e"/>
+        <g fill="none" stroke="#fbfaf6" stroke-width="2.2" stroke-linecap="round">
+          <path d="M60 70c6-10 18-10 22 0s-8 14-12 8"/><path d="M118 70c6-10 18-10 22 0s-8 14-12 8"/>
+          <path d="M92 52c4-7 12-7 16 0"/><path d="M30 56c6-6 14-4 16 4"/><path d="M154 60c2-8 10-10 16-4"/>
+        </g>
+        <!-- band lines -->
+        <path d="M0 132H200M0 138H200" stroke="#23407e" stroke-width="2.4"/>
+        <!-- body: lotus scroll -->
+        <g fill="none" stroke="#23407e" stroke-width="3" stroke-linecap="round">
+          <path d="M-10 200C20 160 50 160 64 196S108 236 124 200 170 160 210 196"/>
+          <path d="M30 172c-10-14 4-28 16-18 8 7-2 18-8 12"/>
+          <path d="M150 226c10 14-4 28-16 18-8-7 2-18 8-12"/>
+          <path d="M96 222c-12 10-26 2-22-10 3-8 14-4 11 3"/>
+        </g>
+        <g fill="#23407e">
+          <!-- lotus flowers -->
+          <path d="M64 196c-12-4-20-18-14-28 6 6 10 10 14 18 4-8 8-12 14-18 6 10-2 24-14 28z"/>
+          <path d="M64 196c-4-10-4-24 0-32 4 8 4 22 0 32z" fill="#fbfaf6" opacity=".8"/>
+          <path d="M146 192c-12-4-20-18-14-28 6 6 10 10 14 18 4-8 8-12 14-18 6 10-2 24-14 28z"/>
+          <path d="M146 192c-4-10-4-24 0-32 4 8 4 22 0 32z" fill="#fbfaf6" opacity=".8"/>
+          <!-- leaves -->
+          <path d="M22 210c10-10 24-8 28 2-10 6-20 6-28-2z"/>
+          <path d="M100 168c8-12 22-12 28-4-8 8-18 10-28 4z"/>
+          <path d="M176 236c-10-10-8-22 2-26 6 8 6 18-2 26z"/>
+          <path d="M86 236c10-4 20 2 20 10-10 2-18-2-20-10z"/>
+        </g>
+        <!-- band -->
+        <path d="M0 262H200M0 268H200" stroke="#23407e" stroke-width="2.4"/>
+        <!-- foot: lotus petal panels -->
+        <g fill="none" stroke="#23407e" stroke-width="2.6">
+          <path d="M40 342V300q12-24 24 0v42M64 342V300q12-24 24 0v42M88 342V300q12-24 24 0v42M112 342V300q12-24 24 0v42M136 342V300q12-24 24 0v42"/>
+        </g>
+        <g fill="#23407e"><circle cx="52" cy="312" r="3"/><circle cx="76" cy="312" r="3"/><circle cx="100" cy="312" r="3"/><circle cx="124" cy="312" r="3"/><circle cx="148" cy="312" r="3"/></g>
+        <rect width="200" height="360" fill="url(#vshade)"/>
+      </g>
+      <path d="M86 8h28v13q0 7 9 11C162 42 188 72 188 120C188 196 152 274 142 342H58C48 274 12 196 12 120C12 72 38 42 77 32q9-4 9-11z" fill="none" stroke="#1b2f5e" stroke-opacity=".25" stroke-width="1.2"/>
+    </symbol>
+    <!-- auspicious cloud 祥云 -->
+    <symbol id="cloud" viewBox="0 0 120 60">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+        <path d="M8 46H104c10 0 14-12 6-18-6-4-14 0-12 6"/>
+        <path d="M20 46c-12-2-14-18-2-22 8-3 14 4 10 10-2 4-8 3-8-1"/>
+        <path d="M34 30c-4-16 12-26 26-18 10 6 8 20-2 20-7 0-8-8-3-10"/>
+        <path d="M66 22c6-12 22-12 28-2 4 8-2 16-10 14-6-1-6-8-1-9"/>
+      </g>
+    </symbol>
+    <!-- key fret 回纹 tile -->
+    <pattern id="fret" width="24" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 11h5V1h12v8H9V5h4" fill="none" stroke="#a92e25" stroke-width="1.4"/><path d="M17 11h7" stroke="#a92e25" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+</svg>
+
 
 <header class="top">
   <div class="wrap">
@@ -264,10 +343,15 @@ footer .logo b{color:var(--ink)}
 <section class="band cream" id="carta">
   <div class="wrap">
     <div class="chead">
-      <div>
+      <svg class="vase l" aria-hidden="true"><use href="#vase"/></svg>
+      <svg class="vase r" aria-hidden="true"><use href="#vase"/></svg>
+      <svg class="cl" style="left:14%;top:6px;width:150px;height:75px" aria-hidden="true"><use href="#cloud"/></svg>
+      <svg class="cl" style="right:15%;top:96px;width:120px;height:60px" aria-hidden="true"><use href="#cloud"/></svg>
+      <div class="txt">
         <span class="mark brush">菜单</span>
         <h2>La carta</h2>
         <p class="lead">Más de cien platos preparados al momento. Elige un tipo de plato para verlos.</p>
+        <svg class="fretline" aria-hidden="true"><rect width="100%" height="12" fill="url(#fret)"/></svg>
       </div>
     </div>
     <div class="cats" id="cats"></div>
@@ -277,7 +361,8 @@ footer .logo b{color:var(--ink)}
 </section>
 
 <section class="band" id="menus">
-  <div class="wrap">
+  <svg class="cl menus-orn" aria-hidden="true"><use href="#cloud"/></svg>
+  <div class="wrap" style="position:relative">
     <span class="mark brush">套餐</span>
     <h2>Nuestros menús</h2>
     <p class="lead">Un menú cerrado a buen precio, para comer a diario o para compartir en la mesa.</p>
@@ -364,6 +449,7 @@ footer .logo b{color:var(--ink)}
   </div>
 </section>
 
+<svg class="fretband" aria-hidden="true"><rect width="100%" height="12" fill="url(#fret)"/></svg>
 <footer>
   <div class="wrap">
     <a class="logo" href="#inicio"><b>MING DYNASTY</b><span class="brush">明朝</span></a>
