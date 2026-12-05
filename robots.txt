@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chenyu13796-dotcom.github.io/ming-dynasty/sitemap.xml
